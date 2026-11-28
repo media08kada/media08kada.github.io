@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin/
+Disallow: /cgi-bin/
+
+Sitemap: https://mediakelapadua.web.id/sitemap.xml
