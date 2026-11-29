@@ -908,3 +908,77 @@ margin-top: 25px;
 }
 /* FAB Artikel Halaman Lain End*/
 
+/* Btn Span Post Start */
+span.post-tag-fly {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: grey;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+    font-size: 12px;
+    color: #fff;
+    font-weight: 500;
+    text-transform: uppercase;
+    padding: 2px 8px;
+    border-radius: 4px;
+    z-index: 999;
+}
+
+span.post-tag-gallery {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: grey;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+    font-size: 12px;
+    color: #fff;
+    font-weight: 500;
+    text-transform: uppercase;
+    padding: 2px 8px;
+    border-radius: 4px;
+    z-index: 999;
+}
+
+/* Tablet */
+@media only screen and (max-width: 768px) {
+    span.post-tag-fly {
+        top: 8px;
+        left: 8px;
+        font-size: 11px;
+        padding: 2px 6px;
+    }
+
+    span.post-tag-gallery {
+        top: 10px;
+        left: 10px;
+        font-size: 10px;
+        padding: 1px 5px;
+        border-radius: 3px;
+    }
+}
+
+/* Mobile */
+@media only screen and (max-width: 600px) {
+    span.post-tag-fly {
+        top: 6px;
+        left: 6px;
+        font-size: 10px;
+        padding: 1px 5px;
+        border-radius: 3px;
+    }
+
+    span.post-tag-gallery {
+        top: 14px;
+        left: 14px;
+        font-size: 10px;
+        padding: 1px 5px;
+        border-radius: 3px;
+    }
+}
+/* Btn Span Post End */
+
+
+
+
