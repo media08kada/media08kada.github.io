@@ -928,7 +928,7 @@ span.post-tag-fly {
     text-transform: uppercase;
     padding: 2px 8px;
     border-radius: 4px;
-    z-index: 999;
+    z-index: 9;
 }
 
 span.post-tag-gallery {
@@ -944,7 +944,7 @@ span.post-tag-gallery {
     text-transform: uppercase;
     padding: 2px 8px;
     border-radius: 4px;
-    z-index: 999;
+    z-index: 9;
 }
 
 /* Tablet */
