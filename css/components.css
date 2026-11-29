@@ -909,6 +909,12 @@ margin-top: 25px;
 /* FAB Artikel Halaman Lain End*/
 
 /* Btn Span Post Start */
+.gambar-wrapper{
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+
 span.post-tag-fly {
     position: absolute;
     top: 10px;
