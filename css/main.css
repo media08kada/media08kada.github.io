@@ -1109,7 +1109,7 @@ background: rgba(0,0,0,.6);
 
 .video-description .btn-subscribe{
   margin: 0;
-  background:#d40303 !important;
+  background: linear-gradient(135deg, rgb(233, 6, 6), rgb(168, 2, 2));
   color:#fff !important;
   border-radius:5px;
   padding:0 20px;
