@@ -191,6 +191,8 @@ img:hover{
   box-shadow: 0 3px 15px rgba(0,0,0,0.08);
   position: fixed;
   top: 0;
+  left: 0;
+  width: 100%;
   z-index: 9999;
 }
 
@@ -1027,7 +1029,7 @@ margin-bottom: 0;
 
 /* Preview Utama */
 .preview-container{
-  width: 90px;
+  width: 90%;
   max-width: 1200px;
   margin: 0 auto 5px;
   aspect-ratio:16/9;
@@ -1543,37 +1545,35 @@ footer h6 a {
       margin-bottom: 6px !important;
     }
 
-/* Video */
-#video{
-  padding: 50px 0 15px;
-  text-align:center;
-}
-
-/* Gallery */
-#gallery{
-  margin-top: 0 !important;
-  margin-bottom: 15px !important;
-  padding-top: 0 !important;
-}
-
-#video h2 {
-  margin-top: 0;
-  margin-bottom: 6px;
-}
-  }
-
-@media (max-width: 768px) {
-    .slider {
-        height: auto !important;
+    #video{
+      padding: 50px 0 15px;
+      text-align:center;
+    }
+    
+    #gallery{
+      margin-top: 0 !important;
+      margin-bottom: 15px !important;
+      padding-top: 0 !important;
     }
 
-    .slider .slides li img {
-        width: 100%;
-        aspect-ratio: 1 / 1;
-        object-fit: cover;
-        display: block;
+    #video h2 {
+      margin-top: 0;
+      margin-bottom: 6px;
     }
-}
+      }
+
+    @media (max-width: 768px) {
+        .slider {
+            height: auto !important;
+        }
+
+        .slider .slides li img {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            display: block;
+        }
+    }
 
   @media only screen and (max-width: 600px) {
   #btn-hero a {
