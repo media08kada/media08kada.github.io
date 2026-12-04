@@ -969,19 +969,21 @@ span.post-tag-gallery {
 /* Mobile */
 @media only screen and (max-width: 600px) {
     span.post-tag-fly {
-        top: 6px;
-        left: 6px;
-        font-size: 10px;
-        padding: 1px 5px;
-        border-radius: 3px;
+        top: 4px;
+        left: 4px;
+        font-size: 9px;
+        padding: 1px 4px;
+        border-radius: 2px;
+        line-height: 1.2;
     }
 
     span.post-tag-gallery {
-        top: 14px;
-        left: 14px;
-        font-size: 10px;
-        padding: 1px 5px;
-        border-radius: 3px;
+        top: 8px;
+        left: 8px;
+        font-size: 9px;
+        padding: 1px 4px;
+        border-radius: 2px;
+        line-height: 1.2;
     }
 }
 /* Btn Span Post End */
