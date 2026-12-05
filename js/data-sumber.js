@@ -90,7 +90,7 @@ const sumberBeritaPilihan = [
     previewIsi: "preview-isi-pilihan-1",
   },
   {
-    url: "Pilihan/cek-kesehatan-gratis-di-rw-08-kelapa-dua.html",
+    url: "Pilihan/tps-sementara-kelurahan-kelapa-dua-dukung-pengelolaan-sampah-warga.html",
     judul: "judul-pilihan-2",
     isi: "isi-pilihan-2",
     previewJudul: "preview-judul-pilihan-2",
