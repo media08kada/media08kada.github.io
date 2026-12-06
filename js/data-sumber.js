@@ -3,7 +3,7 @@ const sumberBeritaUtama = [
   "/berita-utama/mini-konvensi-kbj-tingkat-provinsi-dki-jakarta.html",
   "/berita-utama/verifikasi-lapangan-lomba-kampung-bebas-jentik.html",
   "/berita-utama/rw-08-kelapa-dua-meraih-juara-3-kampung-bebas-jentik.html",
-  "/berita-utama/deklarasi-stbm-kelurahan-kelapa-dua-wujudkan-lingkungan-sehat.html",
+  "/berita-utama/pemeriksaan-dan-pengetesan-hidran-mandiri-rw-08-kelapa-dua.html",
 ];
 
 // Berita-Box Link
@@ -15,7 +15,7 @@ const sumberBerita = {
   "berita-3": "rw-08-kelapa-dua-meraih-juara-3-kampung-bebas-jentik.html",
 
   "berita-4":
-    "deklarasi-stbm-kelurahan-kelapa-dua-wujudkan-lingkungan-sehat.html",
+    "pemeriksaan-dan-pengetesan-hidran-mandiri-rw-08-kelapa-dua.html",
 };
 
 // Data Berita Judul dan Gambar
@@ -38,8 +38,7 @@ const DATA_BERITA = {
   },
 
   "berita-4": {
-    judul:
-      "Deklarasi STBM Kelurahan Kelapa Dua Perkuat Komitmen Wujudkan Lingkungan Sehat dan Bebas Stunting",
+    judul: "Pemeriksaan dan Pengetesan Hidran Mandiri RW 08 Kelapa Dua",
     gambar: "../img/berita-4/D.webp",
   },
 };
@@ -130,9 +129,8 @@ const beritaPopuler = [
     link: "/berita-utama/rw-08-kelapa-dua-meraih-juara-3-kampung-bebas-jentik.html",
   },
   {
-    judul:
-      "Deklarasi STBM Kelurahan Kelapa Dua Perkuat Komitmen Wujudkan Lingkungan Sehat dan Bebas Stunting",
-    link: "/berita-utama/deklarasi-stbm-kelurahan-kelapa-dua-wujudkan-lingkungan-sehat.html",
+    judul: "Pemeriksaan dan Pengetesan Hidran Mandiri RW 08 Kelapa Dua",
+    link: "/berita-utama/pemeriksaan-dan-pengetesan-hidran-mandiri-rw-08-kelapa-dua.html",
   },
   {
     judul: "Baznas Berikan Bantuan Pemasangan Listrik bagi Warga Kelapa Dua",
