@@ -70,7 +70,7 @@ const sumberBeritaWilayah = [
     nomor: 6,
   },
   {
-    url: "berita-wilayah/penanaman-pohon-di-bantaran-kali-pesanggrahan.html",
+    url: "berita-wilayah/deklarasi-stbm-kelurahan-kelapa-dua-wujudkan-lingkungan-sehat.html",
     nomor: 7,
   },
   {
