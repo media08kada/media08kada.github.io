@@ -50,7 +50,7 @@ const sumberBeritaWilayah = [
     nomor: 1,
   },
   {
-    url: "berita-wilayah/kolaborasi-kelurahan-kelapa-dua-smpn-189-jakarta-cegah-tawuran-pelajar.html",
+    url: "berita-wilayah/kolaborasi-kelurahan-kelapa-dua-dan-smpn-189-jakarta-cegah-tawuran.html",
     nomor: 2,
   },
   {
