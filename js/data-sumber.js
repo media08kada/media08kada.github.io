@@ -50,7 +50,7 @@ const sumberBeritaWilayah = [
     nomor: 1,
   },
   {
-    url: "berita-wilayah/gulkarmat-bangun-hodran-mandiri-di-rw-08-kelapa-dua.html",
+    url: "berita-wilayah/kolaborasi-kelurahan-kelapa-dua-smpn-189-jakarta-cegah-tawuran-pelajar.html",
     nomor: 2,
   },
   {
