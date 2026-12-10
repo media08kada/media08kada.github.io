@@ -89,6 +89,11 @@ body.dark-mode #berita p {
     color: #fff !important;
 }
 
+/* Dark Mode Berita 30 Detik */
+body.dark-mode .news-content p{
+    color: #353535 !important; /* grey terang */
+}
+
 
 /* Card */
 body.dark-mode .card {
@@ -631,6 +636,7 @@ body.dark-mode .navbar-fixed nav {
     #donationTable p {
       color: #212121; 
     }
+    
 
     /* Dark mode */
     @media (prefers-color-scheme: dark) {
