@@ -385,7 +385,7 @@ img:hover{
 
 .slider .caption {
   position: absolute;
-  top: 90%;
+  top: 30% !important;
   left: 50%;
   transform: translate(-50%, -50%);
   width: 100%;
@@ -425,6 +425,35 @@ img:hover{
 #berita h2{
   margin-top: -10px !important;
   margin-bottom: 15px !important;
+}
+
+.slider .caption h1,
+.slider .caption h2 {
+    margin-bottom: 8px !important;
+}
+
+.site-intro {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.site-intro p {
+    margin: 0 0 8px 0 !important;
+}
+
+/* Mobile */
+@media only screen and (max-width: 600px) {
+  .slider .caption {
+    top: 15% !important;  
+  }
+
+      .site-intro p {
+        margin-bottom: 5px !important;
+    }
+
+    #btn-hero {
+        margin-top: 0 !important;
+    }
 }
 /* Slider End */
 
