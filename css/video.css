@@ -98,6 +98,25 @@
   }
 }
 
+/* Video Kelurahan */
+.infografis {
+  padding: 20px;
+  text-align: center;
+}
+
+.infografis-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.video-singkat {
+  width: 100%;
+  max-width: 315px;
+  height: auto;
+  border-radius: 12px;
+  text-align: center;
+}
+
 
 
 
