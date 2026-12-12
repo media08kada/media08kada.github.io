@@ -1,7 +1,7 @@
 // Berita Utama
 const sumberBeritaUtama = [
   "/berita-utama/mini-konvensi-kbj-tingkat-provinsi-dki-jakarta.html",
-  "/berita-utama/verifikasi-lapangan-lomba-kampung-bebas-jentik.html",
+  "/berita-utama/pln-serahkan-bantuan-sambungan-listrik-gratis-kepada-warga-kelapa-dua.html",
   "/berita-utama/rw-08-kelapa-dua-meraih-juara-3-kampung-bebas-jentik.html",
   "/berita-utama/pemeriksaan-dan-pengetesan-hidran-mandiri-rw-08-kelapa-dua.html",
 ];
@@ -10,7 +10,7 @@ const sumberBeritaUtama = [
 const sumberBerita = {
   "berita-1": "mini-konvensi-kbj-tingkat-provinsi-dki-jakarta.html",
 
-  "berita-2": "verifikasi-lapangan-lomba-kampung-bebas-jentik.html",
+  "berita-2": "pln-serahkan-bantuan-sambungan-listrik-gratis-kepada-warga-kelapa-dua.html",
 
   "berita-3": "rw-08-kelapa-dua-meraih-juara-3-kampung-bebas-jentik.html",
 
@@ -27,7 +27,7 @@ const DATA_BERITA = {
   },
 
   "berita-2": {
-    judul: "Verifikasi Lapangan Lomba Kampung Bebas Jentik di RW 08 Kelapa Dua",
+    judul: "PLN Serahkan Bantuan Sambungan Listrik Gratis kepada Warga Kelapa Dua",
     gambar: "../img/berita-2/B.webp",
   },
 
@@ -120,8 +120,9 @@ const beritaPopuler = [
     link: "/berita-utama/mini-konvensi-kbj-tingkat-provinsi-dki-jakarta.html",
   },
   {
-    judul: "Verifikasi Lapangan Lomba Kampung Bebas Jentik di RW 08 Kelapa Dua",
-    link: "/berita-utama/verifikasi-lapangan-lomba-kampung-bebas-jentik.html",
+    judul:
+      "PLN Serahkan Bantuan Sambungan Listrik Gratis kepada Warga Kelapa Dua",
+    link: "/berita-utama/pln-serahkan-bantuan-sambungan-listrik-gratis-kepada-warga-kelapa-dua.html",
   },
   {
     judul:
