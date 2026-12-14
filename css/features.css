@@ -877,7 +877,7 @@ body.dark-mode .video-description .btn-subscribe{
 @media (max-width: 1024px) {
   .preview-container,
   .galleries {
-    max-width: 75%; /* tetap sama agar sejajar */
+    max-width: 90%; /* tetap sama agar sejajar */
   }
 }
 
