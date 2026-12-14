@@ -329,6 +329,10 @@ img:hover{
 }
 
 /* Dropdown Menu */
+.dropdown-content {
+  width: 220px !important;
+}
+
 .dropdown-content li > a {
   font-size: 14px !important;
   font-weight: 300 !important;
