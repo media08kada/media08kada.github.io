@@ -279,11 +279,11 @@ img:hover{
   cursor: pointer;
 }
 
-.dropdown-content{
-  top:64px !important;
-  width:220px !important;
-  max-height:none !important;
-  overflow-y:visible !important;
+.dropdown-content {
+  top: 64px !important;
+  max-height: none !important;
+  overflow-y: visible !important;
+  width: 200px !important;
 }
 
 .dropdown-content a,
