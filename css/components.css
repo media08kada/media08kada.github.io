@@ -1,4 +1,4 @@
-/* Card CSS Start Start */
+/* Card CSS Start */
 #pilihan .card {
 overflow: hidden;
 }
@@ -34,7 +34,7 @@ width: 42px;
 height: 42px;
 
 border-radius: 50%;
-background: gray;
+background: #757575;
 
 transition: all 0.3s ease;
 }
@@ -193,7 +193,7 @@ body.dark-mode .modal .modal-footer .btn-flat {
   height: auto;
 }
 
-#icons.btn-floating {
+#icons .btn-floating {
   width: 80px;
   height: 80px;
   line-height: 80px;
@@ -336,7 +336,7 @@ body.dark-mode .modal .modal-footer .btn-flat {
 #berita .author-credit h6 {
   margin-top: 50px;
    font-size: 10px;
-   text-align: lift;
+   text-align: left;
    text-indent: 0;
    font-style: italic;
    color: #333;
@@ -534,29 +534,29 @@ margin-top: 25px;
 /* Cuplikan Kalimat End */
 
 /* Button Like Start */
-#btn-hero {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 10px;
-  flex-wrap: wrap;
-  margin-top: 0;
-  margin-bottom: 5px;
+#btn-hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 0;
+    margin-bottom: 5px;
 }
 
 #btn-hero #like-btn {
   display: flex;
   align-items: center;
-  background: gray;
+  background: #757575;
   color: white;
-  border: 1px solid gray;
+  border: 1px solid #757575;
 }
 
 #btn-hero #like-btn:hover,
 #btn-hero #like-btn:focus,
 #btn-hero #like-btn:active {
-  background: gray;
-  border-color: gray;
+  background: #757575;
+  border-color: #757575;
   color: white;
 }
 
@@ -616,11 +616,6 @@ margin-top: 25px;
     gap: 0;
   }
 
-  .berita-preview .card-image {
-    width: 100px;
-    min-width: 100px;
-  }
-
   .berita-preview .card-image img {
     width: 100%;
     height: 90px;
@@ -644,7 +639,6 @@ margin-top: 25px;
   .berita-preview .card-action a {
     font-size: 14px;
   }
-}
 }
   
 /* Desktop besar */
@@ -757,14 +751,6 @@ margin-top: 25px;
 
 
 /* FAB Artikel Halaman Lain Start */
-/* Container tombol hero */
-#btn-hero{
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
-}
-
 /* Container Share */
 .article-share-fab{
     position: relative;
@@ -986,6 +972,6 @@ span.post-tag-gallery {
 }
 /* Btn Span Post End */
 
-
+/* Responsive media Query */
 
 
