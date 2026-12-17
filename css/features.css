@@ -94,7 +94,6 @@ body.dark-mode .news-content p{
     color: #353535 !important; /* grey terang */
 }
 
-
 /* Card */
 body.dark-mode .card {
   background-color: #353535 ;
@@ -208,91 +207,67 @@ nav .switch label i.material-icons {
   }
 
   /* Dark Mode Populer */
-.dark-mode .popular-news,
-[data-theme="dark"] .popular-news {
-    background: #353535;
-}
+  .dark-mode .popular-news,
+  [data-theme="dark"] .popular-news {
+      background: #353535;
+  }
 
-.dark-mode .popular-header,
-[data-theme="dark"] .popular-header {
-    background: #353535;
-    border-right: 1px solid #4a4a4a;
-}
+  .dark-mode .popular-header,
+  [data-theme="dark"] .popular-header {
+      background: #353535;
+      border-right: 1px solid #4a4a4a;
+  }
 
-.dark-mode .popular-header .label,
-[data-theme="dark"] .popular-header .label {
-    color: #fff;
-}
+  .dark-mode .popular-header .label,
+  [data-theme="dark"] .popular-header .label {
+      color: #fff;
+  }
 
-.dark-mode .ticker-track a,
-[data-theme="dark"] .ticker-track a,
-.dark-mode .ticker-item a,
-[data-theme="dark"] .ticker-item a {
-    color: #fff;
-    font-weight: 400;
-}
+  .dark-mode .ticker-track a,
+  [data-theme="dark"] .ticker-track a,
+  .dark-mode .ticker-item a,
+  [data-theme="dark"] .ticker-item a {
+      color: #fff;
+      font-weight: 400;
+  }
 
-.dark-mode .ticker-controls,
-[data-theme="dark"] .ticker-controls {
-    border-left: 1px solid #4a4a4a;
-}
+  .dark-mode .ticker-controls,
+  [data-theme="dark"] .ticker-controls {
+      border-left: 1px solid #4a4a4a;
+  }
 
-.dark-mode .ticker-controls button,
-[data-theme="dark"] .ticker-controls button {
-    background: #353535;
-}
+  .dark-mode .ticker-controls button,
+  [data-theme="dark"] .ticker-controls button {
+      background: #353535;
+  }
 
-.dark-mode .ticker-controls button i,
-[data-theme="dark"] .ticker-controls button i,
-.dark-mode .material-icons,
-[data-theme="dark"] .material-icons {
-    color: #fff;
-}
+  .dark-mode .ticker-controls button i,
+  [data-theme="dark"] .ticker-controls button i,
+  .dark-mode .material-icons,
+  [data-theme="dark"] .material-icons {
+      color: #fff;
+  }
 
-.dark-mode .ticker-controls button:hover,
-[data-theme="dark"] .ticker-controls button:hover {
-    background: var(--primary);
-}
+  .dark-mode .ticker-controls button:hover,
+  [data-theme="dark"] .ticker-controls button:hover {
+      background: var(--primary);
+  }
 
-.dark-mode .ticker-controls button:hover i,
-[data-theme="dark"] .ticker-controls button:hover i {
-    color: #fff;
-}
-/* Item Dark Mode End */
-  
+  .dark-mode .ticker-controls button:hover i,
+  [data-theme="dark"] .ticker-controls button:hover i {
+      color: #fff;
+  }
+  /* Item Dark Mode End */
+    
   /* Search */
   #search-button {
     margin-right: 0;
     padding-right: 0;
-}
+  }
 
 /* Dark Mode */
 nav .dark-mode-item {
     margin-left: 15px; 
-}
-
-/* Desktop */
-@media (min-width: 992px) {
-nav .switch {
-transform: scale(0.75);
-margin-left: 10px;
-position: relative;
-top: 5px; 
- }
-
-nav .switch .lever {
-width: 30px;
-height: 16px;
-}
-
-nav .switch .lever:after {
-width: 14px;
-height: 14px;
-}
-
-nav .switch input[type=checkbox]:checked + .lever:after {
-left: 15px;
-}
 }
 
 /* Search Form */
@@ -348,7 +323,6 @@ body.dark-mode .dropdown-content li > span {
   color: #000 !important;             
 }
 
-
 /* Default (Light Mode) */
 #wilayah,
 #gallery {
@@ -371,15 +345,6 @@ body.dark-mode .dropdown-content li > span {
   color: #f5f5f5 !important;
 }
 
-/* Responsive (Mobile) */
-@media (max-width: 600px) {
-  .dark-mode #berita,
-  .dark-mode #wilayah,
-  .dark-mode #gallery {
-    background-color: #353535 !important; 
-  }
-}
-
 /* Default (Light Mode) */
 .gallery img {
   margin-bottom: 15px;
@@ -396,45 +361,6 @@ body.dark-mode .gallery img {
 .switch label .lever {
   width: 40px;
   height: 20px;
-}
-
-/* Untuk layar kecil (misalnya max-width 600px) */
-@media (max-width: 600px) {
-  .sidenav .switch label .lever {
-    width: 30px;  
-    height: 15px;
-  }  
-
-  /* Atur ukuran teks label agar proporsional */
-  .sidenav .switch label {
-    font-size: 0.9rem;
-  }
-
-  /* Atur ukuran ikon atau padding jika ada */
-  .sidenav .switch {
-    transform: scale(0.8); 
-    margin-left: 8px;      
-  }
-}
-
-/* Perbesar di layar lebar */
-@media (min-width: 992px) {
-  .switch label .lever {
-    width: 60px;   
-    height: 25px;  
-  }
-
-  .switch label .lever:after {
-    width: 30px;   
-    height: 30px;
-    top: -3px;     
-  }
-
-  /* Ikon kiri/kanan juga bisa diperbesar */
-  .switch label i.material-icons {
-    font-size: 25px; 
-    vertical-align: middle;
-  }
 }
 
 /* Tambahkan jarak vertikal */
@@ -871,45 +797,6 @@ body.dark-mode .video-description .btn-subscribe{
 .galleries img:hover {
   transform: scale(1.05);
 }
-
-
-/* Responsive untuk tablet */
-@media (max-width: 1024px) {
-  .preview-container,
-  .galleries {
-    max-width: 90%; /* tetap sama agar sejajar */
-  }
-}
-
-/* Responsive untuk HP sedang */
-@media (max-width: 768px) {
-  .preview-container,
-  .galleries {
-    max-width: 95%; /* tetap sama agar sejajar */
-  }
-  .galleries {
-    grid-template-columns: repeat(2, 1fr); /* 2 kolom agar lebih kecil */
-    gap: 10px;
-  }
-}
-
-/* Responsive untuk HP kecil */
-@media (max-width: 480px) {
-  .preview-container {
-    margin-bottom: 12px;
-    max-width: 90%; /
-  }
-  .galleries {
-    max-width: 90%; 
-    grid-template-columns: repeat(3, 1fr); 
-    gap: 6px; 
-    margin-top: 0;
-  }
-  .galleries iframe {
-    aspect-ratio: 16 / 9;
-    width: 100%;
-  }
-}
 /* Video css End */
 
 /* Photo/Gallery css Start */
@@ -1143,63 +1030,6 @@ html {
     margin-bottom: 0;
 }
 
-/* Tablet */
-@media (max-width: 768px) {
-
-    #informasi {
-        padding: 45px 18px;
-    }
-
-    #informasi h4 {
-        font-size: 1.7rem;
-        margin-top: 25px;
-        margin-bottom: 20px;
-    }
-
-    #informasi p {
-        font-size: 18px;
-        line-height: 1.2;
-    }
-
-    #informasi p.rata-kiri {
-        font-size: 17px;
-    }
-}
-
-/* Mobile */
-@media (max-width: 480px) {
-
-    #informasi {
-        padding: 35px 15px;
-    }
-
-    /* Judul lebih besar */
-    #informasi h4 {
-        font-size: 2rem;
-        font-weight: 600;
-        margin-top: 50px;
-        margin-bottom: 10px;
-        line-height: 0.9;
-    }
-
-    /* Isi lebih kecil */
-    #informasi p {
-        font-size: 15px;
-        line-height: 1.8;
-        text-align: left;
-        text-align: justify;
-    }
-
-    /* Alamat & website */
-    #informasi p.alamat-redaksi,
-    #informasi p.website {
-        font-size: 14px;
-        line-height: 1.7;
-        font-weight: 600;
-    }
-}
-
-
 /* Informasi Redaksi */
 #informasi {
   padding: 50px 0;
@@ -1277,9 +1107,82 @@ body.dark-mode #informasi strong {
   color: #eeeeee;
 }
 
-/* Tablet */
+
+/* RESPONSIVE MEDIA QUERIES */
+/* 1. DESKTOP (min-width: 992px) */
+@media (min-width: 992px) {
+
+  /* Switch Navbar */
+  nav .switch {
+    transform: scale(0.75);
+    margin-left: 10px;
+    position: relative;
+    top: 5px;
+  }
+
+  nav .switch .lever {
+    width: 60px;
+    height: 25px;
+  }
+
+  nav .switch .lever:after {
+    width: 30px;
+    height: 30px;
+    top: -3px;
+  }
+
+  nav .switch input[type="checkbox"]:checked + .lever:after {
+    left: 15px;
+  }
+
+  /* Switch Umum */
+  .switch label .lever {
+    width: 60px;
+    height: 25px;
+  }
+
+  .switch label .lever:after {
+    width: 30px;
+    height: 30px;
+    top: -3px;
+  }
+
+  /* Ikon Switch */
+  .switch label i.material-icons {
+    font-size: 25px;
+    vertical-align: middle;
+  }
+
+}
+
+
+/* 2. TABLET / LAPTOP KECIL (max-width: 1024px) */
+@media (max-width: 1024px) {
+
+  /* Preview dan Galeri */
+  .preview-container,
+  .galleries {
+    max-width: 90%;
+  }
+
+}
+
+
+/* 3. TABLET (max-width: 768px) */
 @media (max-width: 768px) {
 
+  /* Preview dan Galeri */
+  .preview-container,
+  .galleries {
+    max-width: 95%;
+  }
+
+  .galleries {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  /* Section Informasi */
   #informasi {
     padding: 40px 0;
   }
@@ -1288,6 +1191,22 @@ body.dark-mode #informasi strong {
     font-size: 1.7rem;
   }
 
+  #informasi h4 {
+    font-size: 1.7rem;
+    margin-top: 25px;
+    margin-bottom: 20px;
+  }
+
+  #informasi p {
+    font-size: 18px;
+    line-height: 1.2;
+  }
+
+  #informasi p.rata-kiri {
+    font-size: 17px;
+  }
+
+  /* Card Informasi */
   #informasi .card-panel {
     padding: 25px;
   }
@@ -1296,23 +1215,93 @@ body.dark-mode #informasi strong {
     display: block;
     margin-bottom: 4px;
   }
+
 }
 
-/* Mobile */
-@media (max-width: 480px) {
 
-  #informasi h4 {
-    font-size: 1.5rem;
+/* 4. MOBILE (max-width: 600px) */
+@media (max-width: 600px) {
+
+  /* Background Dark Mode */
+  .dark-mode #berita,
+  .dark-mode #wilayah,
+  .dark-mode #gallery {
+    background-color: #353535 !important;
   }
 
+  /* Switch Sidenav */
+  .sidenav .switch {
+    transform: scale(0.8);
+    margin-left: 8px;
+  }
+
+  .sidenav .switch label {
+    font-size: 0.9rem;
+  }
+
+  .sidenav .switch label .lever {
+    width: 30px;
+    height: 15px;
+  }
+
+}
+
+
+/* 5. MOBILE KECIL (max-width: 480px) */
+@media (max-width: 480px) {
+
+  /* Preview Container */
+  .preview-container {
+    max-width: 90%;
+    margin-bottom: 12px;
+  }
+
+  /* Galeri Video */
+  .galleries {
+    max-width: 90%;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-top: 0;
+  }
+
+  .galleries iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+  }
+
+  /* Section Informasi */
+  #informasi {
+    padding: 35px 15px;
+  }
+
+  /* Judul Informasi */
+  #informasi h4 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-top: 50px;
+    margin-bottom: 10px;
+    line-height: 0.9;
+  }
+
+  /* Paragraf Informasi */
+  #informasi p {
+    font-size: 1.2rem;
+    line-height: 1.7;
+    text-align: justify;
+  }
+
+  /* Alamat dan Website */
+  #informasi p.alamat-redaksi,
+  #informasi p.website {
+    font-size: 14px;
+    line-height: 1.7;
+    font-weight: 600;
+  }
+
+  /* Card Informasi */
   #informasi .card-panel {
     padding: 20px;
     border-radius: 10px;
   }
 
-  #informasi p {
-    font-size: 1.2rem;
-    line-height: 1.7;
-  }
 }
-
