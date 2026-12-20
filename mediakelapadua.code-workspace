@@ -10,5 +10,7 @@
 			"path": "js"
 		}
 	],
-	"settings": {}
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "media08kada"
+	}
 }
